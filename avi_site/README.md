@@ -1,0 +1,3 @@
+# AVI - A Visionary Intellectual
+
+Welcome to the AVI site! Launching soon...
